@@ -1,0 +1,21 @@
+id_produit,nom,categorie,prix
+1,PC Portable XPS 13,Informatique,1299.99
+2,Smartphone Galaxy S23,TÃ©lÃ©phonie,899.5
+3,"Ãcran 27"" 4K",Informatique,349.9
+4,Casque Audio Sans Fil,Audio,129.99
+5,Clavier MÃ©canique RGB,Informatique,89.95
+6,Souris Gaming,Informatique,59.99
+7,Enceinte Bluetooth,Audio,79.9
+8,"Tablette 10""",TÃ©lÃ©phonie,299.99
+9,Imprimante Laser Couleur,Informatique,249.5
+10,Webcam HD,Informatique,69.99
+11,Disque SSD 1To,Stockage,119.9
+12,ClÃ© USB 128Go,Stockage,29.95
+13,Chargeur Rapide USB-C,Accessoires,24.99
+14,CÃ¢ble HDMI 2m,Accessoires,15.5
+15,Adaptateur USB-C vers HDMI,Accessoires,35.99
+16,Routeur Wi-Fi 6,RÃ©seau,159.9
+17,Kit Enceintes 2.1,Audio,149.99
+18,"Moniteur IncurvÃ© 32""",Informatique,399.9
+19,Disque Dur Externe 2To,Stockage,89.99
+20,Console de Jeux,Gaming,499.99

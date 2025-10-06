@@ -1,0 +1,21 @@
+id_client,nom,ville,segment
+1,Martin Dupont,Paris,Particulier
+2,Entreprise ABC,Lyon,Professionnel
+3,Sophie Moreau,Marseille,Particulier
+4,Tech Solutions,Paris,Professionnel
+5,Lucas Bernard,Bordeaux,Particulier
+6,Informatique Plus,Lille,Professionnel
+7,Julie Lambert,Toulouse,Particulier
+8,Global Services,Nantes,Professionnel
+9,Thomas Petit,Strasbourg,Particulier
+10,Future Tech,Nice,Professionnel
+11,Marie Leroy,Montpellier,Particulier
+12,DataCenter Pro,Paris,Professionnel
+13,Pierre Dubois,Rennes,Particulier
+14,Smart Office,Lyon,Professionnel
+15,Camille Martin,Grenoble,Particulier
+16,Digital Shop,Bordeaux,Professionnel
+17,Alexandre Blanc,Toulouse,Particulier
+18,Net Connect,Lille,Professionnel
+19,Emma Rousseau,Nantes,Particulier
+20,Tech Import,Paris,Professionnel
